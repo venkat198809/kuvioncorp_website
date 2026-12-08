@@ -23,7 +23,7 @@ document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 // Static-hosting-friendly enquiry: opens the visitor's email app. Replace this
 // placeholder with the company's real enquiry inbox before publishing.
-const CONTACT_EMAIL = 'hello@kuvioncorp.com';
+const CONTACT_EMAIL = 'support@kuvioncorp.com';
 document.getElementById('contactForm').addEventListener('submit', event => {
   event.preventDefault();
   const form = new FormData(event.currentTarget);
